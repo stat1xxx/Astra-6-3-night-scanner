@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.png
+!figures/*.png
+out.mp4
+in.mp4
+.DS_Store
